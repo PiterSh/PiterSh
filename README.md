@@ -188,7 +188,6 @@ scalable software that solves real-world problems.
 ## 💼 Professional Activity
 
 - Personal GitHub: [@PiterSh](https://github.com/PiterSh)
-- Professional GitHub: [Work account](https://github.com/YOUR-WORK-USERNAME)
 - Current company: Atramentum
 - Location: Spain
 
