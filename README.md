@@ -1,11 +1,10 @@
 ## Hi there 👋
 
-
 # Hi there, I'm Pedro 👋
 
 ## Senior Software Engineer | Full Stack Developer
 
-Software Engineer with over 10 years of experience designing, 
+Software Engineer with over 10 years of experience designing,
 developing, integrating and maintaining software solutions.
 
 Passionate about backend architecture, enterprise applications,
@@ -14,6 +13,8 @@ from concept to production.
 
 Currently working at **Atramentum** as a Senior Software Engineer,
 while developing and maintaining independent technology projects.
+
+*Turns coffee into clean architectures and (mostly) working deploys since 2015.*
 
 ---
 
@@ -143,6 +144,17 @@ maintenance and continuous improvement.
 
 ---
 
+## 🧭 Career Timeline
+
+- **Atramentum** (2022 – present) — Senior Software Engineer. Cloud-native ERP, Java/Spring + TypeScript, Azure.
+- **Softtek** (2021 – 2022) — Full-stack development for large retail clients.
+- **Altia** (2018 – 2021) — Senior Java Developer across public healthcare, retail and public administration projects.
+- **everis** (2015 – 2018) — Java Developer for banking and travel-tech clients.
+
+10+ years, same instinct: ship it, and don't break prod. 😅
+
+---
+
 ## 🌐 Independent Projects
 
 ### Esganga
@@ -188,6 +200,7 @@ scalable software that solves real-world problems.
 ## 💼 Professional Activity
 
 - Personal GitHub: [@PiterSh](https://github.com/PiterSh)
+- LinkedIn: [Pedro Pérez Sola](https://www.linkedin.com/in/pedro-pérez-sola-a43a8851/)
 - Current company: Atramentum
 - Location: Spain
 
@@ -199,3 +212,5 @@ scalable software that solves real-world problems.
 
 Clean code, maintainable architectures, reliable systems
 and continuous improvement.
+
+*Also known for spending weekends debugging side-project infra instead of relaxing.*
