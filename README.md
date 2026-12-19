@@ -186,6 +186,14 @@ https://librosparaviajeros.es
 Independent digital project combining literature, travel
 and web technologies.
 
+### Villamorfos
+
+Local, reusable render engine for animated shorts: Blender (headless)
++ Python + FFmpeg, driven entirely by a JSON scene format — no cloud
+rendering, no paid video APIs. Includes a CI pipeline (GitHub Actions,
+CPU-only Cycles fallback for GPU-less runners) that renders a scene and
+returns the finished video as an artifact.
+
 ### Private Development
 
 A portfolio of private software projects covering:
