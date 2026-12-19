@@ -35,20 +35,25 @@ while developing and maintaining independent technology projects.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PiterSh&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="PiterSh's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PiterSh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PiterSh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+## 🏆 GitHub Trophies
 
 <p align="left">
   <img src="https://github-profile-trophy.vercel.app/?username=PiterSh&theme=tokyonight&no-frame=true&row=1&column=7" alt="GitHub Trophies" />
 </p>
+
+<!--
+PENDIENTE: instancia propia de github-readme-stats (cuenta tambien repos
+privados). Desplegada en Vercel (pperezsolas-projects/github-readme-stats,
+token PAT_1 con scopes repo+read:user) pero ahora mismo devuelve error de
+GitHub API sin causa identificada. En cuanto funcione, descomentar este
+bloque tal cual (no hace falta tocar Vercel ni el token, la imagen se
+carga en vivo cada vez que alguien visita el perfil):
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats-pi-azure.vercel.app/api?username=PiterSh&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="PiterSh's GitHub stats" />
+  <img height="165" src="https://github-readme-stats-pi-azure.vercel.app/api/top-langs/?username=PiterSh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+-->
 
 ---
 
